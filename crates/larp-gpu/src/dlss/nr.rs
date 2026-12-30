@@ -460,7 +460,7 @@ struct Tuning {
 impl Tuning {
     const DEFAULT: Tuning = Tuning {
         preset: 0,
-        style: 0,
+        style: 1,
         intensity: 1.0,
         local_structure: 1.0,
         local_tone: 0.0,
