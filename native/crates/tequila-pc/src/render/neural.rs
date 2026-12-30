@@ -145,7 +145,7 @@ pub(crate) struct Options {
 }
 
 /// As Tequila gives them (`crates/larp-gpu/src/dlss/nr.rs`).
-pub(crate) const DEFAULTS: Options = Options { preset: 0, style: 0, intensity: 1.0, tone: 0.0, structure: 1.0, skin: -1.0, mask: true, ui: true };
+pub(crate) const DEFAULTS: Options = Options { preset: 0, style: 1, intensity: 1.0, tone: 0.0, structure: 1.0, skin: -1.0, mask: true, ui: true };
 impl Options {
     /// The model wants them when it is made and for every picture.
     fn tell(&self, map: Map) {
